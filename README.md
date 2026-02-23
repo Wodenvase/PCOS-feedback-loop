@@ -202,29 +202,6 @@ visualizer.plot_time_series(...)
 
 ---
 
-## 📚 Academic Context
-
-### Why This Project Is MSc-Perfect
-
-✅ **Multi-scale feedback system**  
-✅ **Neuro + endocrine crossover**  
-✅ **ODEs (no heavy PDEs)** — computationally tractable  
-✅ **Interpretable parameters** — biological grounding  
-✅ **Strong public health relevance** — PCOS affects 5-15% of women
-
-### UvA Computational Science Fit
-
-> *"I am interested in modelling endocrine feedback systems using nonlinear dynamical systems, with a focus on how feedback dysregulation leads to pathological stable states."*
-
-This sentence fits **perfectly** into UvA's systems biology / computational modeling track.
-
-### Suggested Titles
-
-- "Nonlinear Feedback Dynamics of the Hypothalamic–Pituitary–Ovarian Axis in PCOS"
-- "Stability and Bifurcation Analysis of Hormonal Feedback in Polycystic Ovary Syndrome"
-- "A Systems-Level Model of Endocrine Dysregulation in PCOS"
-
----
 
 ## ⚠️ Explicit Limitations
 
@@ -296,16 +273,3 @@ PCOS/
 
 Computational modeling of neuroendocrine systems.
 
----
-
-## 📜 License
-
-MIT License - see [LICENSE](LICENSE) for details.
-
----
-
-## 🙏 Acknowledgments
-
-Inspired by systems biology approaches to reproductive endocrinology and the need for mechanistic models of feedback dysregulation in PCOS.
-
----
